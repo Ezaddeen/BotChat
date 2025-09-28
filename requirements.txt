@@ -1,0 +1,31 @@
+# الأساسيات
+fastapi
+uvicorn
+python-dotenv
+
+# LangChain ومكوناته
+langchain
+langchain-google-genai
+langchain-chroma
+langchain-community
+langchain-openai
+langchain-cohere
+langchain-anthropic
+langchain-deepseek
+langchain-ollama
+langchain-deepseek
+
+# تضمين محلي
+sentence-transformers
+tiktoken
+
+# تحميل المستندات ومعالجتها
+unstructured
+python-docx
+pypdf
+
+# أدوات إضافية للمراقبة وتحسين الأداء
+watchdog         # لمراقبة مجلد المستندات
+httpx            # للطلبات غير المتزامنة إذا احتجت
+rich             # لطباعة ملونة في الطرفية
+textblob
