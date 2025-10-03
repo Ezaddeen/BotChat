@@ -21,7 +21,7 @@ COHERE_API_KEY = os.getenv("COHERE_API_KEY")
 # قائمة النماذج
 llm_models = [
     ChatGoogleGenerativeAI(
-        model="gemini-1.5-flash",
+        model="gemini-2.5-flash",
         google_api_key=GEMINI_API_KEY,
         temperature=0
     ),
